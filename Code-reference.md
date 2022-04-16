@@ -44,7 +44,15 @@ Here is a summary of the standalone commands
 | CmdRenameItems.cs  | This class sets the parameter "IfcName" for elements such as doors and rooms. The name includes the id of the element in the Revit model. The name is stored in the ifc model and used to query the elements when importing results  |
 | CmdResultAnimation  | This project includes classes implementing the animation of simulation results via a modeless dialog |
 
-
-
 ## Configuration files 
+This is a summary of the configuration files. These files are used to store properties and tabulated data so it can be parsed by the add-in. 
 
+| File  | Description |
+| ------------- | ------------- |
+| building-group.csv | List of Building Groups according to the IBC code* |
+| room-functions.csv | List of Room Functions and corresponding Occupant Load Factors according to IBC code (sqm/occupant) |
+| shared-pramas-list.csv | List of shared parameters that can be imported into Revit by the add-in. It includes the definition and default values  |
+| Table-1006.2.1.csv | Copy of the Table n°1006.2.1 from the IBC code* in CSV format |
+| Table-1017-2.csv | Copy of the Table n°1017.2 from the IBC code* in CSV format  |
+
+* [International Building Code](https://codes.iccsafe.org/content/IBC2018P5)

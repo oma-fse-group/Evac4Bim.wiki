@@ -55,4 +55,4 @@ This is a summary of the configuration files. These files are used to store prop
 | Table-1006.2.1.csv | Copy of the Table n°1006.2.1 from the IBC code* in CSV format |
 | Table-1017-2.csv | Copy of the Table n°1017.2 from the IBC code* in CSV format  |
 
-* [International Building Code](https://codes.iccsafe.org/content/IBC2018P5)
+*[International Building Code](https://codes.iccsafe.org/content/IBC2018P5)

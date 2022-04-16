@@ -33,13 +33,16 @@ Here is a summary of the standalone commands
 | CmdExport.cs  | This class provides a shortcut for calling the IFC exporter. The IFC exporter must be loaded into Revit - at startup - through a separate addin. This class calls the exporter with pre-defiend parameters. It will intercept the export and fill empty fields with default values |
 | CmdGenerateInputFile.cs  | This class allows user to export an extended pathfinder input file. The original input file (containing the geometry) is selected by the user then additional properties -extracted from the model - are appended to the input file  |
 | CmdIBCCheck.cs  | This class performs an automated review of specific IBC prescriptions related to fire evacuation. It checks various requirements at different levels : space => storey => stair => building. The results are displayed in the form of text notes, color schemes and object coloring (doors and stairs)|
-| CmdImportParameter.cs  | Content Cell  |
-| CmdLaunchResults.cs  | Content Cell  |
-| CmdLoadParameters.cs  | Content Cell  |
-| CmdMakePaths.cs  | Content Cell  |
-| CmdPlotCharts.cs  | Content Cell  |
-| CmdRenameItems.cs  | Content Cell  |
-| CmdResultAnimation.cs  | Content Cell  |
+| CmdImportParameter.cs  | This class imports simulation results and stores them in shared parameters|
+| CmdLaunchResults.cs  | This class enables the user to launch Pathfinder results from the Revit UI (The path to the binary must be defined first in the project parameters => PathfinderResultsBinary)  |
+| CmdLoadParameters.cs  | This class loads shared parameters in the Revit project. The shared parameters are parsed from a CSV file which contains name, type and applicable category  |
+| CmdMakePaths  | This class generates travel paths from rooms to a specified exit. It can also store the horizontal travel distance |
+| CmdSelectPreferredExit  | This class allows user to assign an exit to a selected room  |
+| CmdSelectPreferredStair  | This class allows user to assign a stairway to different rooms
+| CmdAssignLinkedComponent  | This class allows to link individual stairs part of a multi-storey system in order to compute the vertical travel distance
+| CmdPlotCharts.cs  | This class plots various charts from imported simulation results  |
+| CmdRenameItems.cs  | This class sets the parameter "IfcName" for elements such as doors and rooms. The name includes the id of the element in the Revit model. The name is stored in the ifc model and used to query the elements when importing results  |
+| CmdResultAnimation  | This project includes classes implementing the animation of simulation results via a modeless dialog |
 
 
 

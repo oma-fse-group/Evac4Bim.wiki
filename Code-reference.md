@@ -17,8 +17,30 @@ The main entry point to the program is the **Evac4Bim.MainApp** class. This clas
 
 The standalone commands can execute several tasks such as reading files, defining new shared parameters, lookup and edit parameters ,etc. They make use of the methods and objects offered by the Revit API. 
 
-The commands consists of class inheriting the **IExternalCommand** interface and implement the **Execute** method which defines the actions of the command after the user selects it.
- 
+Each command consists of a class inheriting the **IExternalCommand** interface and implements the **Execute** method which is called by Revit after the user runs it. The main argument of the **Execute** is an **ExternalCommandData** object which gives access to the current Revit Document, UI and Project. 
+
+The logic of each command/class is described in comments written throughout the code
+
+Here is a summary of the standalone commands 
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| CmdBuildingGroup.cs  | Content Cell  |
+| CmdCreateSchedules.cs  | Content Cell  |
+| CmdEditOccupantProfiles.cs  | Content Cell  |
+| CmdEditParameters.cs  | Content Cell  |
+| CmdEditRoomFunction.cs  | Content Cell  |
+| CmdExportIfc.cs  | Content Cell  |
+| CmdGenerateInputFile.cs  | Content Cell  |
+| CmdIBCCheck.cs  | Content Cell  |
+| CmdImportParameter.cs  | Content Cell  |
+| CmdLaunchResults.cs  | Content Cell  |
+| CmdLoadParameters.cs  | Content Cell  |
+| CmdMakePaths.cs  | Content Cell  |
+| CmdPlotCharts.cs  | Content Cell  |
+| CmdRenameItems.cs  | Content Cell  |
+| CmdResultAnimation.cs  | Content Cell  |
+
 
 
 ## Configuration files 

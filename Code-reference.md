@@ -17,9 +17,9 @@ The main entry point to the program is the **Evac4Bim.MainApp** class. This clas
 
 The standalone commands can execute several tasks such as reading files, defining new shared parameters, lookup and edit parameters ,etc. They make use of the methods and objects offered by the Revit API. 
 
-Each command consists of a class inheriting the **IExternalCommand** interface and implements the **Execute** method which is called by Revit after the user runs it. The main argument of the **Execute** is an **ExternalCommandData** object which gives access to the current Revit Document, UI and Project. 
+Each command consists of a class inheriting the **IExternalCommand** interface and implementing the **Execute** method which is called by Revit after the user runs it. The main argument of the **Execute** command is an **ExternalCommandData** object which gives access to the current Revit Document, UI and Project. 
 
-The logic of each command/class is described in comments written throughout the code
+The logic of each command/class is described in the comments written throughout the code
 
 Here is a summary of the standalone commands 
 

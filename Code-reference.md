@@ -23,16 +23,16 @@ The logic of each command/class is described in comments written throughout the 
 
 Here is a summary of the standalone commands 
 
-| First Header  | Second Header |
+| Class  | Description |
 | ------------- | ------------- |
-| CmdBuildingGroup.cs  | Content Cell  |
-| CmdCreateSchedules.cs  | Content Cell  |
-| CmdEditOccupantProfiles.cs  | Content Cell  |
-| CmdEditParameters.cs  | Content Cell  |
-| CmdEditRoomFunction.cs  | Content Cell  |
-| CmdExportIfc.cs  | Content Cell  |
-| CmdGenerateInputFile.cs  | Content Cell  |
-| CmdIBCCheck.cs  | Content Cell  |
+| CmdBuildingGroup.cs  | This class allows the user to define the building group of the model. Then, it initializes variables which depend on the building group such as max travel distance and width per occupant  |
+| CmdCreateSchedules.cs  | This class creates schedules  in the Revit UI to display simulation results that were imported  |
+| CmdEditOccupantProfiles.cs  | This class enables the user to edit/store occupant profiles in the model  |
+| CmdEditParameters.cs  | This class schedules the fields that need to be edited prior the prescriptive check  |
+| CmdEditRoomFunction.cs  | This class allows the user to define the function of a room. Then, it initializes variables which depend on the room function such as AreaPerOccupantSpace, load factor  |
+| CmdExport.cs  | This class provides a shortcut for calling the IFC exporter. The IFC exporter must be loaded into Revit - at startup - through a separate addin. This class calls the exporter with pre-defiend parameters. It will intercept the export and fill empty fields with default values |
+| CmdGenerateInputFile.cs  | This class allows user to export an extended pathfinder input file. The original input file (containing the geometry) is selected by the user then additional properties -extracted from the model - are appended to the input file  |
+| CmdIBCCheck.cs  | This class performs an automated review of specific IBC prescriptions related to fire evacuation. It checks various requirements at different levels : space => storey => stair => building. The results are displayed in the form of text notes, color schemes and object coloring (doors and stairs)|
 | CmdImportParameter.cs  | Content Cell  |
 | CmdLaunchResults.cs  | Content Cell  |
 | CmdLoadParameters.cs  | Content Cell  |
